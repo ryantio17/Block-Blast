@@ -14,20 +14,48 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   tresholdVal: 219
   activeSquareTextures:
-  - texture: {fileID: 21300000, guid: 96bd238f13fd58943bc6337a081390ca, type: 3}
-    squareColor: 1
-  - texture: {fileID: 21300000, guid: 5e9e57ac597c493468965ef3973dcb2a, type: 3}
+  - texture: {fileID: 21300000, guid: 12f502dfb736b144fb70163d5d288b09, type: 3}
+    squareColor: 22
+  - texture: {fileID: 21300000, guid: e74fb96e78cf3d346af2b93a2ce234ad, type: 3}
+    squareColor: 12
+  - texture: {fileID: 21300000, guid: b302a04e78c9f044a8c42eb48d255690, type: 3}
     squareColor: 2
-  - texture: {fileID: 21300000, guid: d6cfba04c22259e4a8e83aa3c956f25d, type: 3}
-    squareColor: 3
-  - texture: {fileID: 21300000, guid: 6bf0865f10fe56645985957b179a0506, type: 3}
-    squareColor: 4
-  - texture: {fileID: 21300000, guid: 96bd238f13fd58943bc6337a081390ca, type: 3}
-    squareColor: 5
+  - texture: {fileID: 21300000, guid: ddc054f3e4d91ce439ea95c0a464b73f, type: 3}
+    squareColor: 24
+  - texture: {fileID: 21300000, guid: 939d9ebc803f7694299ce92339f20053, type: 3}
+    squareColor: 9
   - texture: {fileID: 21300000, guid: eadd4a7fc36ae73469187b676e24b525, type: 3}
-    squareColor: 6
-  - texture: {fileID: 21300000, guid: 5e9e57ac597c493468965ef3973dcb2a, type: 3}
+    squareColor: 15
+  - texture: {fileID: 21300000, guid: 00d7f6599a8a43d49ab89192304b31b7, type: 3}
+    squareColor: 21
+  - texture: {fileID: 21300000, guid: 53c13e98eb1e8564f942ad9e96751d96, type: 3}
+    squareColor: 4
+  - texture: {fileID: 21300000, guid: de540675d0c4bc84aa27988a7142b8dc, type: 3}
+    squareColor: 13
+  - texture: {fileID: 21300000, guid: bb4a9066e11a68c42ac4b612188b028f, type: 3}
+    squareColor: 5
+  - texture: {fileID: 21300000, guid: 6f0463decf8c0f84eb876c8705c2b484, type: 3}
+    squareColor: 1
+  - texture: {fileID: 21300000, guid: c94fcf7802f8f4145a1ac8bbf79de7fc, type: 3}
+    squareColor: 14
+  - texture: {fileID: 21300000, guid: 09205da65ea5ab045afaf7467f71a9e8, type: 3}
+    squareColor: 3
+  - texture: {fileID: 21300000, guid: e3520747d97ac594bbeeabbb317c5a52, type: 3}
+    squareColor: 11
+  - texture: {fileID: 21300000, guid: de6b88f00207d964c9c1d328f7680e72, type: 3}
+    squareColor: 10
+  - texture: {fileID: 21300000, guid: 65f8890f735208747b1ae6e38e5c9b59, type: 3}
     squareColor: 7
-  - texture: {fileID: 21300000, guid: d6cfba04c22259e4a8e83aa3c956f25d, type: 3}
+  - texture: {fileID: 21300000, guid: 06dd39bfb3e31564fab3013c4d238b31, type: 3}
     squareColor: 8
-  currentColor: 2
+  - texture: {fileID: 21300000, guid: 4a943b1584e5be54f8c7776a5a8fe8e7, type: 3}
+    squareColor: 18
+  - texture: {fileID: 21300000, guid: f43b7ed4d5b5e2345bdcf77bb558d64c, type: 3}
+    squareColor: 23
+  - texture: {fileID: 21300000, guid: 4e7c19b45b6aec941a46914e67d431af, type: 3}
+    squareColor: 16
+  - texture: {fileID: 21300000, guid: 00d7f6599a8a43d49ab89192304b31b7, type: 3}
+    squareColor: 21
+  - texture: {fileID: 21300000, guid: 6a8196c1d530fc94a8d5e85f079d52de, type: 3}
+    squareColor: 6
+  currentColor: 12

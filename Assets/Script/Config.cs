@@ -15,5 +15,22 @@ public class Config : MonoBehaviour
         Green,
         Pink,
         Purple,
+        FuzzyRed,
+        FuzzyBlue,
+        FuzzyOrange,
+        FuzzyMint,
+        FuzzyYellow,
+        FuzzyGreen,
+        FuzzyPink,
+        FuzzyPurple,
+        Red3D,
+        Blue3D,
+        Orange3D,
+        Mint3D,
+        Yellow3D,
+        Green3D,
+        Pink3D,
+        Purple3D,
+        
     };
 }
